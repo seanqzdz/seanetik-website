@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /contact.php
+Disallow: /mesure.php
+
+Sitemap: https://seanetik.com/sitemap.xml

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Plan du site pour les moteurs de recherche. Ajouter ici toute nouvelle page, et changer lastmod quand elle change. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://seanetik.com/</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://seanetik.com/actualites.html</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://seanetik.com/commanditaires.html</loc><lastmod>2026-11-25</lastmod></url>
+</urlset>

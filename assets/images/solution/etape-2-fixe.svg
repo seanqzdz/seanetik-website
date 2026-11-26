@@ -1,0 +1,240 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1250 540" width="1250" height="540"><title>Étape 2 : le robot nettoie la coque, piloté depuis le quai</title><style></style><defs><clipPath id="cadre"><rect width="1250" height="540"/></clipPath></defs><g clip-path="url(#cadre)"><g id="g382">
+        <rect width="1250" height="540" fill="#e9eef3" id="rect230" />
+        <path d="M540,302 q20,-7 40,0 q20,7 40,0 q20,-7 40,0 q20,7 40,0 q20,-7 40,0 q20,7 40,0 q20,-7 40,0 q20,7 40,0 q20,-7 40,0 q20,7 40,0 q20,-7 40,0 q20,7 40,0 q20,-7 40,0 q20,7 40,0 q20,-7 40,0 q20,7 40,0 q20,-7 40,0 q20,7 40,0 V560 H540Z" fill="#b3d9f3" id="path230" />
+        <path d="M540,302 q20,-7 40,0 q20,7 40,0 q20,-7 40,0 q20,7 40,0 q20,-7 40,0 q20,7 40,0 q20,-7 40,0 q20,7 40,0 q20,-7 40,0 q20,7 40,0 q20,-7 40,0 q20,7 40,0 q20,-7 40,0 q20,7 40,0 q20,-7 40,0 q20,7 40,0 q20,-7 40,0 q20,7 40,0" fill="none" stroke="#349ada" stroke-width="5" opacity=".75" id="path231" />
+        <path d="M590,372 q13,-8 26,0 t26,0" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".75" id="path232" />
+        <path d="M740,500 q13,-8 26,0 t26,0" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".75" id="path233" />
+        <path d="M1180,400 q13,-8 26,0 t26,0" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".75" id="path234" />
+        <path d="M1150,490 q13,-8 26,0 t26,0" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".75" id="path235" />
+        <rect x="978" y="-10" width="68" height="40" fill="#4d5d6e" id="rect235" />
+        <rect x="978" y="6" width="68" height="12" fill="#93a3b1" id="rect236" />
+        <rect x="928" y="26" width="168" height="40" rx="6" fill="#4d5d6e" id="rect237" />
+        <rect x="888" y="62" width="248" height="78" fill="#fff" stroke="#4d5d6e" stroke-width="5" id="rect238" />
+        <rect x="908" y="82" width="40" height="30" rx="5" fill="#93a3b1" id="rect239" />
+        <rect x="964" y="82" width="40" height="30" rx="5" fill="#93a3b1" id="rect240" />
+        <rect x="1020" y="82" width="40" height="30" rx="5" fill="#93a3b1" id="rect241" />
+        <rect x="1076" y="82" width="40" height="30" rx="5" fill="#93a3b1" id="rect242" />
+        <path d="M826,106 H888 M1136,106 H1198 M830,140 v-34 M859,140 v-34 M1165,140 v-34 M1194,140 v-34" stroke="#4d5d6e" stroke-width="5" fill="none" id="path242" />
+        <path d="M826,140 H1198 L1184,302 C1178,440 1096,514 1012,522 C928,514 846,440 840,302Z" fill="#4d5d6e" id="path243" />
+        <path d="M837,262 H1187 L1184,302 H840Z" fill="#93a3b1" id="path244" />
+        <circle cx="907" cy="205" r="12" fill="#c7d1da" id="circle244" />
+        <circle cx="977" cy="205" r="12" fill="#c7d1da" id="circle245" />
+        <circle cx="1047" cy="205" r="12" fill="#c7d1da" id="circle246" />
+        <circle cx="1117" cy="205" r="12" fill="#c7d1da" id="circle247" />
+        <path d="M840,302 H1184 C1178,440 1096,514 1012,522 C928,514 846,440 840,302Z" fill="#b8433a" id="path247" />
+        <path d="M1012,328 V514" stroke="#8f2f28" stroke-width="5" opacity=".6" id="path248" />
+        <clipPath id="hu2">
+          <path d="M840,302 H1184 C1178,440 1096,514 1012,522 C928,514 846,440 840,302Z" id="path249" />
+        </clipPath>
+        <clipPath id="di2">
+          <path clip-rule="evenodd" d="M700,250 H1300 V560 H700Z M800,232 H902 Q948,232 948,278 V367.10400000000004 Q948,413.10400000000004 902,413.10400000000004 H800Z" id="path250" />
+        </clipPath>
+        <g clip-path="url(#hu2)" id="g331">
+          <g clip-path="url(#di2)" id="g330">
+            <rect x="830" y="302" width="364" height="240" fill="#6aa52a" id="rect250" />
+            <circle cx="841" cy="310" r="23" fill="#4a8a18" id="circle250" />
+            <circle cx="877" cy="309" r="23" fill="#6aa52a" id="circle251" />
+            <circle cx="935" cy="312" r="19" fill="#3d7a10" id="circle252" />
+            <circle cx="976" cy="319" r="19" fill="#4a8a18" id="circle253" />
+            <circle cx="1009" cy="319" r="19" fill="#6aa52a" id="circle254" />
+            <circle cx="1058" cy="307" r="27" fill="#4a8a18" id="circle255" />
+            <circle cx="1096" cy="313" r="19" fill="#4a8a18" id="circle256" />
+            <circle cx="1148" cy="319" r="19" fill="#6aa52a" id="circle257" />
+            <circle cx="1201" cy="315" r="27" fill="#3d7a10" id="circle258" />
+            <circle cx="856" cy="348" r="23" fill="#3d7a10" id="circle259" />
+            <circle cx="914" cy="344" r="27" fill="#4a8a18" id="circle260" />
+            <circle cx="947" cy="357" r="27" fill="#3d7a10" id="circle261" />
+            <circle cx="995" cy="356" r="27" fill="#4a8a18" id="circle262" />
+            <circle cx="1040" cy="351" r="19" fill="#4a8a18" id="circle263" />
+            <circle cx="1080" cy="344" r="27" fill="#3d7a10" id="circle264" />
+            <circle cx="1133" cy="357" r="23" fill="#4a8a18" id="circle265" />
+            <circle cx="1170" cy="344" r="19" fill="#6aa52a" id="circle266" />
+            <circle cx="1210" cy="352" r="19" fill="#3d7a10" id="circle267" />
+            <circle cx="844" cy="379" r="27" fill="#6aa52a" id="circle268" />
+            <circle cx="892" cy="388" r="23" fill="#4a8a18" id="circle269" />
+            <circle cx="934" cy="392" r="19" fill="#4a8a18" id="circle270" />
+            <circle cx="971" cy="393" r="27" fill="#6aa52a" id="circle271" />
+            <circle cx="1008" cy="387" r="27" fill="#4a8a18" id="circle272" />
+            <circle cx="1060" cy="390" r="27" fill="#6aa52a" id="circle273" />
+            <circle cx="1095" cy="392" r="23" fill="#6aa52a" id="circle274" />
+            <circle cx="1142" cy="393" r="19" fill="#3d7a10" id="circle275" />
+            <circle cx="1192" cy="382" r="27" fill="#4a8a18" id="circle276" />
+            <circle cx="865" cy="426" r="23" fill="#4a8a18" id="circle277" />
+            <circle cx="902" cy="428" r="23" fill="#3d7a10" id="circle278" />
+            <circle cx="945" cy="427" r="27" fill="#4a8a18" id="circle279" />
+            <circle cx="998" cy="425" r="27" fill="#6aa52a" id="circle280" />
+            <circle cx="1036" cy="418" r="19" fill="#6aa52a" id="circle281" />
+            <circle cx="1077" cy="421" r="27" fill="#3d7a10" id="circle282" />
+            <circle cx="1117" cy="429" r="27" fill="#4a8a18" id="circle283" />
+            <circle cx="1169" cy="423" r="19" fill="#6aa52a" id="circle284" />
+            <circle cx="1218" cy="425" r="27" fill="#4a8a18" id="circle285" />
+            <circle cx="835" cy="466" r="27" fill="#3d7a10" id="circle286" />
+            <circle cx="889" cy="462" r="23" fill="#6aa52a" id="circle287" />
+            <circle cx="931" cy="453" r="23" fill="#3d7a10" id="circle288" />
+            <circle cx="964" cy="456" r="19" fill="#3d7a10" id="circle289" />
+            <circle cx="1021" cy="455" r="19" fill="#6aa52a" id="circle290" />
+            <circle cx="1052" cy="453" r="19" fill="#6aa52a" id="circle291" />
+            <circle cx="1112" cy="453" r="23" fill="#3d7a10" id="circle292" />
+            <circle cx="1141" cy="456" r="27" fill="#6aa52a" id="circle293" />
+            <circle cx="1187" cy="458" r="23" fill="#3d7a10" id="circle294" />
+            <circle cx="868" cy="489" r="19" fill="#3d7a10" id="circle295" />
+            <circle cx="911" cy="501" r="23" fill="#4a8a18" id="circle296" />
+            <circle cx="943" cy="490" r="19" fill="#6aa52a" id="circle297" />
+            <circle cx="993" cy="501" r="27" fill="#6aa52a" id="circle298" />
+            <circle cx="1045" cy="486" r="19" fill="#4a8a18" id="circle299" />
+            <circle cx="1077" cy="486" r="27" fill="#6aa52a" id="circle300" />
+            <circle cx="1119" cy="494" r="27" fill="#3d7a10" id="circle301" />
+            <circle cx="1166" cy="497" r="19" fill="#4a8a18" id="circle302" />
+            <circle cx="1212" cy="492" r="19" fill="#6aa52a" id="circle303" />
+            <circle cx="838" cy="528" r="27" fill="#6aa52a" id="circle304" />
+            <circle cx="886" cy="522" r="19" fill="#3d7a10" id="circle305" />
+            <circle cx="934" cy="530" r="19" fill="#4a8a18" id="circle306" />
+            <circle cx="977" cy="533" r="23" fill="#4a8a18" id="circle307" />
+            <circle cx="1014" cy="525" r="19" fill="#3d7a10" id="circle308" />
+            <circle cx="1057" cy="532" r="19" fill="#4a8a18" id="circle309" />
+            <circle cx="1095" cy="537" r="27" fill="#6aa52a" id="circle310" />
+            <circle cx="1141" cy="525" r="23" fill="#6aa52a" id="circle311" />
+            <circle cx="1198" cy="527" r="23" fill="#4a8a18" id="circle312" />
+            <g transform="translate(902,350) rotate(-20) scale(1.15)" id="g313">
+              <path d="M-11,7 Q-10,-9 0,-9 Q10,-9 11,7Z" fill="#efe6bd" stroke="#857a48" stroke-width="2.5" id="path312" />
+              <path d="M-4,6 L-2,-7 M4,6 L2,-7" stroke="#857a48" stroke-width="2" id="path313" />
+            </g>
+            <g transform="translate(1072,336) rotate(15) scale(1.15)" id="g315">
+              <path d="M-11,7 Q-10,-9 0,-9 Q10,-9 11,7Z" fill="#efe6bd" stroke="#857a48" stroke-width="2.5" id="path314" />
+              <path d="M-4,6 L-2,-7 M4,6 L2,-7" stroke="#857a48" stroke-width="2" id="path315" />
+            </g>
+            <g transform="translate(982,418) rotate(0) scale(1.15)" id="g317">
+              <path d="M-11,7 Q-10,-9 0,-9 Q10,-9 11,7Z" fill="#efe6bd" stroke="#857a48" stroke-width="2.5" id="path316" />
+              <path d="M-4,6 L-2,-7 M4,6 L2,-7" stroke="#857a48" stroke-width="2" id="path317" />
+            </g>
+            <g transform="translate(1130,388) rotate(30) scale(1.15)" id="g319">
+              <path d="M-11,7 Q-10,-9 0,-9 Q10,-9 11,7Z" fill="#efe6bd" stroke="#857a48" stroke-width="2.5" id="path318" />
+              <path d="M-4,6 L-2,-7 M4,6 L2,-7" stroke="#857a48" stroke-width="2" id="path319" />
+            </g>
+            <g transform="translate(916,446) rotate(-35) scale(1.15)" id="g321">
+              <path d="M-11,7 Q-10,-9 0,-9 Q10,-9 11,7Z" fill="#efe6bd" stroke="#857a48" stroke-width="2.5" id="path320" />
+              <path d="M-4,6 L-2,-7 M4,6 L2,-7" stroke="#857a48" stroke-width="2" id="path321" />
+            </g>
+            <g transform="translate(1056,478) rotate(10) scale(1.15)" id="g323">
+              <path d="M-11,7 Q-10,-9 0,-9 Q10,-9 11,7Z" fill="#efe6bd" stroke="#857a48" stroke-width="2.5" id="path322" />
+              <path d="M-4,6 L-2,-7 M4,6 L2,-7" stroke="#857a48" stroke-width="2" id="path323" />
+            </g>
+            <g transform="translate(1014,352) rotate(5) scale(1.15)" id="g325">
+              <path d="M-11,7 Q-10,-9 0,-9 Q10,-9 11,7Z" fill="#efe6bd" stroke="#857a48" stroke-width="2.5" id="path324" />
+              <path d="M-4,6 L-2,-7 M4,6 L2,-7" stroke="#857a48" stroke-width="2" id="path325" />
+            </g>
+            <g transform="translate(1104,446) rotate(25) scale(1.15)" id="g327">
+              <path d="M-11,7 Q-10,-9 0,-9 Q10,-9 11,7Z" fill="#efe6bd" stroke="#857a48" stroke-width="2.5" id="path326" />
+              <path d="M-4,6 L-2,-7 M4,6 L2,-7" stroke="#857a48" stroke-width="2" id="path327" />
+            </g>
+            <g transform="translate(952,372) rotate(-10) scale(1.15)" id="g329">
+              <path d="M-11,7 Q-10,-9 0,-9 Q10,-9 11,7Z" fill="#efe6bd" stroke="#857a48" stroke-width="2.5" id="path328" />
+              <path d="M-4,6 L-2,-7 M4,6 L2,-7" stroke="#857a48" stroke-width="2" id="path329" />
+            </g>
+          </g>
+        </g>
+        <circle cx="859" cy="416" r="23" fill="#3d7a10" id="circle331" />
+        <g transform="translate(844,423) rotate(245)" id="g332">
+          <path d="M-11,7 Q-10,-9 0,-9 Q10,-9 11,7Z" fill="#efe6bd" stroke="#857a48" stroke-width="2.5" id="path331" />
+          <path d="M-4,6 L-2,-7 M4,6 L2,-7" stroke="#857a48" stroke-width="2" id="path332" />
+        </g>
+        <circle cx="869" cy="436" r="22" fill="#6aa52a" id="circle332" />
+        <circle cx="880" cy="453" r="17" fill="#4a8a18" id="circle333" />
+        <circle cx="893" cy="469" r="25" fill="#3d7a10" id="circle334" />
+        <g transform="translate(881,479) rotate(228)" id="g335">
+          <path d="M-11,7 Q-10,-9 0,-9 Q10,-9 11,7Z" fill="#efe6bd" stroke="#857a48" stroke-width="2.5" id="path334" />
+          <path d="M-4,6 L-2,-7 M4,6 L2,-7" stroke="#857a48" stroke-width="2" id="path335" />
+        </g>
+        <circle cx="907" cy="483" r="19" fill="#6aa52a" id="circle335" />
+        <circle cx="922" cy="495" r="23" fill="#4a8a18" id="circle336" />
+        <circle cx="937" cy="505" r="22" fill="#3d7a10" id="circle337" />
+        <g transform="translate(929,519) rotate(211)" id="g338">
+          <path d="M-11,7 Q-10,-9 0,-9 Q10,-9 11,7Z" fill="#efe6bd" stroke="#857a48" stroke-width="2.5" id="path337" />
+          <path d="M-4,6 L-2,-7 M4,6 L2,-7" stroke="#857a48" stroke-width="2" id="path338" />
+        </g>
+        <circle cx="953" cy="514" r="17" fill="#6aa52a" id="circle338" />
+        <circle cx="970" cy="521" r="25" fill="#4a8a18" id="circle339" />
+        <circle cx="987" cy="526" r="19" fill="#3d7a10" id="circle340" />
+        <g transform="translate(983,541) rotate(194)" id="g341">
+          <path d="M-11,7 Q-10,-9 0,-9 Q10,-9 11,7Z" fill="#efe6bd" stroke="#857a48" stroke-width="2.5" id="path340" />
+          <path d="M-4,6 L-2,-7 M4,6 L2,-7" stroke="#857a48" stroke-width="2" id="path341" />
+        </g>
+        <circle cx="1004" cy="529" r="23" fill="#6aa52a" id="circle341" />
+        <circle cx="1190" cy="323" r="22" fill="#4a8a18" id="circle342" />
+        <circle cx="1187" cy="349" r="17" fill="#3d7a10" id="circle343" />
+        <g transform="translate(1203,352) rotate(100)" id="g344">
+          <path d="M-11,7 Q-10,-9 0,-9 Q10,-9 11,7Z" fill="#efe6bd" stroke="#857a48" stroke-width="2.5" id="path343" />
+          <path d="M-4,6 L-2,-7 M4,6 L2,-7" stroke="#857a48" stroke-width="2" id="path344" />
+        </g>
+        <circle cx="1181" cy="373" r="25" fill="#6aa52a" id="circle344" />
+        <circle cx="1174" cy="396" r="19" fill="#4a8a18" id="circle345" />
+        <circle cx="1165" cy="416" r="23" fill="#3d7a10" id="circle346" />
+        <g transform="translate(1180,423) rotate(115)" id="g347">
+          <path d="M-11,7 Q-10,-9 0,-9 Q10,-9 11,7Z" fill="#efe6bd" stroke="#857a48" stroke-width="2.5" id="path346" />
+          <path d="M-4,6 L-2,-7 M4,6 L2,-7" stroke="#857a48" stroke-width="2" id="path347" />
+        </g>
+        <circle cx="1155" cy="436" r="22" fill="#6aa52a" id="circle347" />
+        <circle cx="1144" cy="453" r="17" fill="#4a8a18" id="circle348" />
+        <circle cx="1131" cy="469" r="25" fill="#3d7a10" id="circle349" />
+        <g transform="translate(1143,479) rotate(132)" id="g350">
+          <path d="M-11,7 Q-10,-9 0,-9 Q10,-9 11,7Z" fill="#efe6bd" stroke="#857a48" stroke-width="2.5" id="path349" />
+          <path d="M-4,6 L-2,-7 M4,6 L2,-7" stroke="#857a48" stroke-width="2" id="path350" />
+        </g>
+        <circle cx="1117" cy="483" r="19" fill="#6aa52a" id="circle350" />
+        <circle cx="1102" cy="495" r="23" fill="#4a8a18" id="circle351" />
+        <circle cx="1087" cy="505" r="22" fill="#3d7a10" id="circle352" />
+        <g transform="translate(1095,519) rotate(149)" id="g353">
+          <path d="M-11,7 Q-10,-9 0,-9 Q10,-9 11,7Z" fill="#efe6bd" stroke="#857a48" stroke-width="2.5" id="path352" />
+          <path d="M-4,6 L-2,-7 M4,6 L2,-7" stroke="#857a48" stroke-width="2" id="path353" />
+        </g>
+        <circle cx="1071" cy="514" r="17" fill="#6aa52a" id="circle353" />
+        <circle cx="1054" cy="521" r="25" fill="#4a8a18" id="circle354" />
+        <circle cx="1037" cy="526" r="19" fill="#3d7a10" id="circle355" />
+        <g transform="translate(1041,541) rotate(166)" id="g356">
+          <path d="M-11,7 Q-10,-9 0,-9 Q10,-9 11,7Z" fill="#efe6bd" stroke="#857a48" stroke-width="2.5" id="path355" />
+          <path d="M-4,6 L-2,-7 M4,6 L2,-7" stroke="#857a48" stroke-width="2" id="path356" />
+        </g>
+        <circle cx="1020" cy="529" r="23" fill="#6aa52a" id="circle356" />
+        <path transform="translate(875,319)" d="M0,-13 Q1.56,-1.56 13,0 Q1.56,1.56 0,13 Q-1.56,1.56 -13,0 Q-1.56,-1.56 0,-13Z" fill="#fff" id="path357" />
+        <path d="M791,395 C747,408 712,421 664,389 C640,347 632,250 632,180 C632,110 600,78 516,78" fill="none" stroke="#4d5d6e" stroke-width="28" stroke-linecap="round" id="path358" />
+        <path d="M791,395 C747,408 712,421 664,389 C640,347 632,250 632,180 C632,110 600,78 516,78" fill="none" stroke="#fff" stroke-width="17" stroke-linecap="round" id="path359" />
+        <rect x="-10" y="288" width="550" height="260" fill="#d6d0c4" id="rect359" />
+        <rect x="528" y="288" width="12" height="260" fill="#bdb6a8" id="rect360" />
+        <rect x="-10" y="274" width="562" height="26" rx="6" fill="#a59e90" id="rect361" />
+        <path d="M-10,372 H528" stroke="#bdb6a8" stroke-width="3.5" opacity=".7" id="path361" />
+        <path d="M-10,448 H528" stroke="#bdb6a8" stroke-width="3.5" opacity=".7" id="path362" />
+        <path d="M-10,524 H528" stroke="#bdb6a8" stroke-width="3.5" opacity=".7" id="path363" />
+        <path d="M200,296 v76" stroke="#bdb6a8" stroke-width="3.5" opacity=".7" id="path364" />
+        <path d="M380,372 v76" stroke="#bdb6a8" stroke-width="3.5" opacity=".7" id="path365" />
+        <path d="M120,448 v76" stroke="#bdb6a8" stroke-width="3.5" opacity=".7" id="path366" />
+        <path d="M192,215 h-34 v55" fill="none" stroke="#93a3b1" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" id="path367" />
+        <rect x="190" y="206" width="332" height="18" rx="6" fill="#93a3b1" id="rect367" />
+        <circle cx="412" cy="244" r="28" fill="#93a3b1" id="circle367" />
+        <circle cx="412" cy="244" r="10" fill="#fff" id="circle368" />
+        <circle cx="478" cy="244" r="28" fill="#93a3b1" id="circle369" />
+        <circle cx="478" cy="244" r="10" fill="#fff" id="circle370" />
+        <rect x="352" y="38" width="164" height="168" rx="16" fill="#93a3b1" stroke="#4d5d6e" stroke-width="5" id="rect370" />
+        <path fill="#fff" d="M378.96 138V103.73H402.42V109.94H386.09V118.63H400.12V124.84H386.09V138ZM405.46 138V112.88H412.36V138ZM405.46 110.63V103.73H412.36V110.63ZM417.42 138V103.18H424.32V138ZM441.47 138.28Q436.92 138.28 434.41 135.81Q431.91 133.35 431.91 128.94V118.86H427.67V112.88H427.9Q429.84 112.88 430.87 111.92Q431.91 110.95 431.91 109.02V107.18H438.81V112.88H444.69V118.86H438.81V128.48Q438.81 129.77 439.27 130.62Q439.73 131.47 440.69 131.88Q441.66 132.3 443.08 132.3Q443.41 132.3 443.82 132.25Q444.23 132.2 444.69 132.16V138Q444 138.09 443.13 138.18Q442.26 138.28 441.47 138.28ZM448.74 138V112.88H455.18V118.91L454.72 118.04Q455.55 114.86 457.46 113.73Q459.37 112.61 461.99 112.61H463.46V118.59H461.3Q458.77 118.59 457.21 120.13Q455.64 121.67 455.64 124.48V138ZM478.6 138.55Q474.59 138.55 471.65 136.78Q468.71 135.01 467.1 132.02Q465.49 129.03 465.49 125.4Q465.49 121.62 467.17 118.68Q468.84 115.74 471.7 114.03Q474.55 112.33 478.14 112.33Q481.13 112.33 483.43 113.28Q485.73 114.22 487.31 115.92Q488.9 117.62 489.73 119.85Q490.56 122.08 490.56 124.71Q490.56 125.44 490.49 126.16Q490.42 126.87 490.23 127.37H471.42V122.31H486.32L483.06 124.71Q483.52 122.73 483.01 121.19Q482.51 119.65 481.24 118.75Q479.98 117.85 478.14 117.85Q476.34 117.85 475.05 118.73Q473.77 119.6 473.12 121.3Q472.48 123 472.62 125.44Q472.43 127.56 473.12 129.17Q473.81 130.78 475.24 131.68Q476.66 132.57 478.69 132.57Q480.53 132.57 481.84 131.84Q483.15 131.1 483.89 129.81L489.41 132.43Q488.67 134.27 487.08 135.65Q485.5 137.03 483.33 137.79Q481.17 138.55 478.6 138.55Z" id="path370" />
+        <circle cx="62" cy="98" r="27" fill="#f28c28" id="circle371" />
+        <path d="M26,274 V172 Q26,132 62,132 Q98,132 98,172 V274Z" fill="#f28c28" id="path371" />
+        <rect x="126" y="198" width="10" height="76" fill="#b3600f" id="rect371" />
+        <rect x="112" y="266" width="38" height="8" rx="3" fill="#b3600f" id="rect372" />
+        <rect x="100" y="148" width="64" height="48" rx="7" fill="#fff" stroke="#b3600f" stroke-width="5" transform="rotate(-10 132 173)" id="rect373" />
+        <path d="M111,178 l14,-12 l11,9 l13,-16" fill="none" stroke="#f28c28" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" id="path373" />
+        <g transform="translate(852.1,377.1) rotate(-106.6) scale(1.0)" id="g379">
+          <rect x="-24" y="-9" width="14" height="9" rx="3" fill="#b3600f" id="rect374" />
+          <rect x="10" y="-9" width="14" height="9" rx="3" fill="#b3600f" id="rect375" />
+          <rect x="-38" y="-62" width="76" height="54" rx="9" fill="#f28c28" stroke="#b3600f" stroke-width="5" id="rect376" />
+          <circle cx="-52" cy="-19" r="14" fill="#fff" stroke="#b3600f" stroke-width="5" id="circle376" />
+          <circle cx="-52" cy="-48" r="14" fill="#fff" stroke="#b3600f" stroke-width="5" id="circle377" />
+          <circle cx="52" cy="-19" r="14" fill="#fff" stroke="#b3600f" stroke-width="5" id="circle378" />
+          <circle cx="52" cy="-48" r="14" fill="#fff" stroke="#b3600f" stroke-width="5" id="circle379" />
+        </g>
+        <circle cx="818" cy="387" r="96" fill="none" stroke="#f28c28" stroke-width="9" stroke-linecap="round" stroke-dasharray="0.1 19" id="circle380" class="anneau" />
+        <rect x="588" y="471" width="158" height="58" rx="29" fill="#fff" stroke="#b3600f" stroke-width="4" id="rect380" />
+        <path fill="#b3600f" d="M614.87 511.62V484.8H625.13Q627.9 484.8 630.04 485.77Q632.18 486.74 633.41 488.65Q634.63 490.56 634.63 493.36Q634.63 496.1 633.37 498.03Q632.11 499.95 629.99 500.92L636.11 511.62H629.84L623.22 499.77L626.82 501.9H620.45V511.62ZM620.45 497.04H625.16Q626.35 497.04 627.21 496.57Q628.08 496.1 628.56 495.27Q629.05 494.44 629.05 493.36Q629.05 492.25 628.56 491.42Q628.08 490.59 627.21 490.12Q626.35 489.66 625.16 489.66H620.45ZM648.24 512.05Q645.32 512.05 642.93 510.72Q640.53 509.38 639.11 507.06Q637.69 504.74 637.69 501.79Q637.69 498.8 639.11 496.5Q640.53 494.19 642.93 492.86Q645.32 491.53 648.24 491.53Q651.15 491.53 653.53 492.86Q655.91 494.19 657.33 496.5Q658.75 498.8 658.75 501.79Q658.75 504.74 657.33 507.06Q655.91 509.38 653.53 510.72Q651.15 512.05 648.24 512.05ZM648.24 507.19Q649.71 507.19 650.81 506.5Q651.91 505.82 652.54 504.6Q653.17 503.37 653.17 501.79Q653.17 500.2 652.54 499Q651.91 497.79 650.81 497.09Q649.71 496.39 648.24 496.39Q646.76 496.39 645.65 497.09Q644.53 497.79 643.9 499Q643.27 500.2 643.27 501.79Q643.27 503.37 643.9 504.6Q644.53 505.82 645.65 506.5Q646.76 507.19 648.24 507.19ZM672.93 512.05Q670.92 512.05 669.21 511.31Q667.5 510.57 666.45 509.13L666.96 508.02V511.62H661.92V484.36H667.32V495.7L666.49 494.62Q667.46 493.15 669.14 492.34Q670.81 491.53 672.97 491.53Q675.78 491.53 678.05 492.9Q680.31 494.26 681.65 496.59Q682.98 498.91 682.98 501.79Q682.98 504.63 681.66 506.97Q680.35 509.31 678.08 510.68Q675.81 512.05 672.93 512.05ZM672.29 507.19Q673.8 507.19 674.95 506.5Q676.1 505.82 676.75 504.6Q677.4 503.37 677.4 501.79Q677.4 500.2 676.75 499Q676.1 497.79 674.95 497.09Q673.8 496.39 672.29 496.39Q670.85 496.39 669.71 497.07Q668.58 497.76 667.95 498.98Q667.32 500.2 667.32 501.79Q667.32 503.37 667.95 504.6Q668.58 505.82 669.71 506.5Q670.85 507.19 672.29 507.19ZM695.9 512.05Q692.99 512.05 690.59 510.72Q688.2 509.38 686.78 507.06Q685.35 504.74 685.35 501.79Q685.35 498.8 686.78 496.5Q688.2 494.19 690.59 492.86Q692.99 491.53 695.9 491.53Q698.82 491.53 701.19 492.86Q703.57 494.19 704.99 496.5Q706.41 498.8 706.41 501.79Q706.41 504.74 704.99 507.06Q703.57 509.38 701.19 510.72Q698.82 512.05 695.9 512.05ZM695.9 507.19Q697.38 507.19 698.48 506.5Q699.57 505.82 700.2 504.6Q700.83 503.37 700.83 501.79Q700.83 500.2 700.2 499Q699.57 497.79 698.48 497.09Q697.38 496.39 695.9 496.39Q694.43 496.39 693.31 497.09Q692.19 497.79 691.56 499Q690.93 500.2 690.93 501.79Q690.93 503.37 691.56 504.6Q692.19 505.82 693.31 506.5Q694.43 507.19 695.9 507.19ZM719.05 511.83Q715.49 511.83 713.52 509.91Q711.56 507.98 711.56 504.52V496.64H708.25V491.96H708.43Q709.94 491.96 710.75 491.2Q711.56 490.45 711.56 488.94V487.5H716.96V491.96H721.57V496.64H716.96V504.16Q716.96 505.17 717.32 505.84Q717.68 506.5 718.44 506.83Q719.19 507.15 720.31 507.15Q720.56 507.15 720.89 507.12Q721.21 507.08 721.57 507.04V511.62Q721.03 511.69 720.35 511.76Q719.66 511.83 719.05 511.83Z" id="path380" />
+        <rect x="6" y="56" width="178" height="230" rx="44" fill="none" stroke="#f28c28" stroke-width="9" stroke-linecap="round" stroke-dasharray="0.1 19" id="rect381" />
+        <rect x="11" y="289" width="233" height="58" rx="29" fill="#fff" stroke="#b3600f" stroke-width="4" id="rect382" />
+        <path fill="#b3600f" d="M51.14 330.67Q48.12 330.67 45.52 329.63Q42.93 328.58 41.01 326.69Q39.08 324.8 38 322.28Q36.92 319.76 36.92 316.81Q36.92 313.86 37.98 311.34Q39.04 308.82 40.97 306.95Q42.9 305.08 45.49 304.03Q48.08 302.99 51.14 302.99Q54.2 302.99 56.79 304.03Q59.38 305.08 61.31 306.95Q63.24 308.82 64.3 311.34Q65.36 313.86 65.36 316.81Q65.36 319.76 64.28 322.28Q63.2 324.8 61.27 326.69Q59.35 328.58 56.76 329.63Q54.16 330.67 51.14 330.67ZM51.14 325.63Q52.98 325.63 54.54 324.98Q56.11 324.34 57.3 323.17Q58.48 322 59.13 320.38Q59.78 318.76 59.78 316.81Q59.78 314.87 59.13 313.27Q58.48 311.66 57.3 310.48Q56.11 309.29 54.54 308.66Q52.98 308.03 51.14 308.03Q49.3 308.03 47.74 308.66Q46.17 309.29 44.98 310.48Q43.8 311.66 43.15 313.27Q42.5 314.87 42.5 316.81Q42.5 318.76 43.15 320.38Q43.8 322 44.98 323.17Q46.17 324.34 47.74 324.98Q49.3 325.63 51.14 325.63ZM68.92 337.44V310.58H73.96V314.33L73.5 313.25Q74.47 311.77 76.14 310.96Q77.82 310.15 79.98 310.15Q82.78 310.15 85.05 311.52Q87.32 312.89 88.65 315.21Q89.98 317.53 89.98 320.41Q89.98 323.26 88.67 325.6Q87.36 327.94 85.09 329.3Q82.82 330.67 79.94 330.67Q77.92 330.67 76.21 329.93Q74.5 329.2 73.46 327.76L74.32 326.64V337.44ZM79.29 325.81Q80.8 325.81 81.96 325.13Q83.11 324.44 83.76 323.22Q84.4 322 84.4 320.41Q84.4 318.83 83.76 317.62Q83.11 316.42 81.96 315.71Q80.8 315.01 79.29 315.01Q77.85 315.01 76.72 315.7Q75.58 316.38 74.95 317.6Q74.32 318.83 74.32 320.41Q74.32 322 74.95 323.22Q75.58 324.44 76.72 325.13Q77.85 325.81 79.29 325.81ZM102.62 330.67Q99.49 330.67 97.18 329.29Q94.88 327.9 93.62 325.56Q92.36 323.22 92.36 320.38Q92.36 317.42 93.67 315.12Q94.99 312.82 97.22 311.48Q99.45 310.15 102.26 310.15Q104.6 310.15 106.4 310.89Q108.2 311.63 109.44 312.96Q110.68 314.29 111.33 316.04Q111.98 317.78 111.98 319.84Q111.98 320.41 111.93 320.97Q111.87 321.53 111.73 321.92H97V317.96H108.67L106.11 319.84Q106.47 318.29 106.08 317.08Q105.68 315.88 104.69 315.17Q103.7 314.47 102.26 314.47Q100.86 314.47 99.85 315.16Q98.84 315.84 98.34 317.17Q97.83 318.5 97.94 320.41Q97.8 322.07 98.34 323.33Q98.88 324.59 99.99 325.29Q101.11 325.99 102.69 325.99Q104.13 325.99 105.16 325.42Q106.18 324.84 106.76 323.83L111.08 325.88Q110.5 327.32 109.26 328.4Q108.02 329.48 106.33 330.08Q104.64 330.67 102.62 330.67ZM99.52 307.2 101.61 300.72H108.56L104.82 307.2ZM115.15 330.24V310.58H120.19V315.3L119.83 314.62Q120.48 312.13 121.97 311.25Q123.46 310.37 125.52 310.37H126.67V315.05H124.98Q123 315.05 121.77 316.25Q120.55 317.46 120.55 319.66V330.24ZM135.13 330.67Q133 330.67 131.46 329.99Q129.91 329.3 129.08 328.03Q128.25 326.75 128.25 324.98Q128.25 323.33 129.01 322.05Q129.76 320.77 131.33 319.91Q132.9 319.04 135.24 318.68L141.25 317.71V321.67L136.21 322.57Q135.06 322.79 134.44 323.31Q133.83 323.83 133.83 324.8Q133.83 325.7 134.52 326.21Q135.2 326.71 136.21 326.71Q137.54 326.71 138.55 326.14Q139.56 325.56 140.11 324.57Q140.67 323.58 140.67 322.39V317.28Q140.67 316.16 139.79 315.41Q138.91 314.65 137.4 314.65Q135.96 314.65 134.86 315.44Q133.76 316.24 133.26 317.53L128.94 315.48Q129.51 313.82 130.77 312.64Q132.03 311.45 133.8 310.8Q135.56 310.15 137.65 310.15Q140.13 310.15 142.04 311.05Q143.95 311.95 145.01 313.55Q146.07 315.16 146.07 317.28V330.24H141.03V327.07L142.26 326.86Q141.39 328.15 140.35 329Q139.3 329.84 138.01 330.26Q136.71 330.67 135.13 330.67ZM159.5 330.46Q155.94 330.46 153.97 328.53Q152.01 326.6 152.01 323.15V315.26H148.7V310.58H148.88Q150.39 310.58 151.2 309.83Q152.01 309.07 152.01 307.56V306.12H157.41V310.58H162.02V315.26H157.41V322.79Q157.41 323.8 157.77 324.46Q158.13 325.13 158.89 325.45Q159.64 325.78 160.76 325.78Q161.01 325.78 161.34 325.74Q161.66 325.7 162.02 325.67V330.24Q161.48 330.31 160.8 330.38Q160.11 330.46 159.5 330.46ZM174.66 330.67Q171.52 330.67 169.22 329.29Q166.92 327.9 165.66 325.56Q164.4 323.22 164.4 320.38Q164.4 317.42 165.71 315.12Q167.02 312.82 169.26 311.48Q171.49 310.15 174.3 310.15Q176.64 310.15 178.44 310.89Q180.24 311.63 181.48 312.96Q182.72 314.29 183.37 316.04Q184.02 317.78 184.02 319.84Q184.02 320.41 183.96 320.97Q183.91 321.53 183.76 321.92H169.04V317.96H180.7L178.15 319.84Q178.51 318.29 178.11 317.08Q177.72 315.88 176.73 315.17Q175.74 314.47 174.3 314.47Q172.89 314.47 171.88 315.16Q170.88 315.84 170.37 317.17Q169.87 318.5 169.98 320.41Q169.83 322.07 170.37 323.33Q170.91 324.59 172.03 325.29Q173.14 325.99 174.73 325.99Q176.17 325.99 177.19 325.42Q178.22 324.84 178.8 323.83L183.12 325.88Q182.54 327.32 181.3 328.4Q180.06 329.48 178.36 330.08Q176.67 330.67 174.66 330.67ZM194.24 330.67Q191.86 330.67 190.19 329.65Q188.52 328.62 187.65 326.78Q186.79 324.95 186.79 322.5V310.58H192.19V322.07Q192.19 323.18 192.64 324.03Q193.09 324.88 193.92 325.34Q194.74 325.81 195.79 325.81Q196.87 325.81 197.68 325.34Q198.49 324.88 198.94 324.03Q199.39 323.18 199.39 322.07V310.58H204.79V330.24H199.75V326.35L200.04 327.22Q199.35 328.98 197.82 329.83Q196.29 330.67 194.24 330.67ZM208.75 330.24V310.58H213.79V315.3L213.43 314.62Q214.08 312.13 215.57 311.25Q217.06 310.37 219.12 310.37H220.27V315.05H218.58Q216.6 315.05 215.37 316.25Q214.15 317.46 214.15 319.66V330.24Z" id="path382" />
+      </g>
+    </g></svg>

@@ -1,0 +1,467 @@
+/* Feuille commune à toutes les pages du site (index.html, actualites.html, commanditaires.html).
+   Sortie de index.html le 2026-11-24 pour que chaque page suive la même charte. */
+
+/* ════════════════════════════════════════════════════════════════
+   Remplace Tailwind (retiré le 2026-11-25) : remise à zéro + utilitaires encore utilisés
+   Les pages chargeaient Tailwind par CDN ; il n'en servait plus que la remise à zéro (« preflight »)
+   et quelques classes. Seule la part dont le rendu dépend est gardée ici, avec les valeurs de Tailwind.
+   Non repris, car chaque élément concerné a déjà son propre style : titres (taille, graisse), liens
+   (couleur, soulignement), listes (puces, retraits), gras, curseurs des boutons.
+   Les utilitaires sont à la FIN du fichier : ils doivent passer après la charte, comme sous Tailwind.
+   ════════════════════════════════════════════════════════════════ */
+/* Boîtes : bordure comprise dans la taille ; bordures à zéro mais pleines (une largeur suffit à en tracer une) */
+*, ::before, ::after { box-sizing: border-box; border-width: 0; border-style: solid; border-color: #e5e7eb; }
+/* Interligne 1,5 hérité partout ; pas de grossissement du texte ni de flash au toucher sur téléphone */
+html { line-height: 1.5; -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
+body { margin: 0; line-height: inherit; }
+/* Paragraphes, titres, figures : sans marges */
+blockquote, dd, dl, figure, h1, h2, h3, h4, h5, h6, hr, p, pre { margin: 0; }
+/* Indice (CO₂) : plus petit, sans déranger l'interligne */
+sub { font-size: 75%; line-height: 0; position: relative; vertical-align: baseline; bottom: -0.25em; }
+/* Boutons et champs : police, taille et couleur héritées, sans marge, sans fond ni allure native */
+button, input, optgroup, select, textarea { font-family: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-size: 100%; font-weight: inherit; line-height: inherit; letter-spacing: inherit; color: inherit; margin: 0; padding: 0; }
+button, input:where([type=button]), input:where([type=reset]), input:where([type=submit]) { -webkit-appearance: button; background-color: transparent; background-image: none; }
+/* Firefox seulement : texte indicatif des champs non pâli, pas de lueur rouge sur un champ invalide, contour de focus normal */
+input::placeholder, textarea::placeholder { opacity: 1; }
+:-moz-ui-invalid { box-shadow: none; }
+:-moz-focusring { outline: auto; }
+/* Images et médias : en bloc, jamais plus larges que leur conteneur */
+audio, canvas, embed, iframe, img, object, svg, video { display: block; vertical-align: middle; }
+img, video { max-width: 100%; height: auto; }
+
+/* ════════════════════════════════════════════════════════════════
+   CHARTE DU SITE (24 nov. 2026) — VALEURS COMMUNES
+   La seule source des couleurs, polices, tailles, espacements, arrondis et ombres.
+   Une section n'invente aucune valeur : elle utilise celles-ci. Une valeur qui manque s'ajoute ici.
+   Référence visuelle : refontes/2026-11_mise-a-jour/preparation/charte.html (option C).
+   ════════════════════════════════════════════════════════════════ */
+:root {
+  /* Couleurs du guide de marque */
+  --azure: #349ADA;   --azur: #349ADA;
+  --azur-fonce: #2378B0;         /* survol des boutons */
+  --vert: #7EC636;
+  --marine: #0D1E2E;
+  --navy: #1E3A52;
+  --brume: #EEF3F8;
+  --blanc: #FFFFFF;
+  --ardoise: #3A5A72;
+  --gris: #7A9AB0;
+  --orange-procede: #F28C28;     /* « Comment ça marche » seulement : schémas et pastilles d'étapes */
+
+  /* Rôles du texte : fond clair par défaut, inversés par .fond-fonce */
+  --couleur-titre: var(--marine);
+  --couleur-texte: var(--ardoise);
+  --couleur-legende: var(--ardoise);
+  --couleur-chiffre: var(--azure);
+  --couleur-filet: rgba(13,30,46,0.12);
+
+  /* Polices : Big Shoulders pour les titres, Inter pour le texte, Orbitron pour la signature (logo, chiffres, repères) */
+  --police-titre: 'Big Shoulders Display', 'Arial Narrow', sans-serif;
+  --police-texte: 'Inter', Arial, sans-serif;
+  --police-signe: 'Orbitron', 'Inter', sans-serif;
+
+  /* Échelle de texte (dix niveaux) */
+  --t-chiffre: clamp(2.75rem, 5.2vw, 4.25rem);
+  --t-h1: clamp(3.5rem, 7.8vw, 6.8rem);
+  --t-h2: clamp(2.6rem, 4.7vw, 3.9rem);
+  --t-h3: clamp(1.5rem, 2.2vw, 1.85rem);
+  --t-h4: 1.3rem;
+  --t-chapeau: clamp(1.125rem, 1.4vw, 1.25rem);
+  --t-texte: 1.0625rem;
+  --t-legende: 0.875rem;
+  --t-repere: 0.8125rem;
+  --t-bouton: 0.9375rem;
+
+  /* Espacements */
+  --e-1: 4px;  --e-2: 8px;  --e-3: 12px; --e-4: 16px; --e-5: 24px;
+  --e-6: 32px; --e-7: 48px; --e-8: 64px; --e-9: 96px; --e-10: 128px;
+  --section-y: clamp(80px, 10vw, 136px);
+  --marge-x: clamp(20px, 5.5vw, 80px);
+  --largeur: 1280px;
+
+  /* Arrondis */
+  --r-petit: 8px;       /* photos, cartes, boutons, champs, notes */
+  --r-grand: 32px;      /* bandes et grands encadrés */
+  --r-pastille: 999px;  /* étiquettes sur les photos */
+
+  /* Ombres (celles de la section Équipe) */
+  --ombre-posee: 0 1px 2px rgba(13,30,46,0.06), 0 6px 18px rgba(13,30,46,0.06);
+  --ombre-levee: 0 2px 6px rgba(13,30,46,0.08), 0 22px 48px -12px rgba(13,30,46,0.24);
+  --ombre-flottante: 0 4px 12px rgba(13,30,46,0.12), 0 44px 90px -24px rgba(13,30,46,0.45);
+
+  --ressort: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Fond foncé (marine ou scène) : les rôles du texte s'inversent */
+.fond-fonce {
+  --couleur-titre: #fff;
+  --couleur-texte: rgba(255,255,255,0.78);
+  --couleur-legende: rgba(255,255,255,0.6);
+  --couleur-chiffre: var(--vert);
+  --couleur-filet: rgba(255,255,255,0.16);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--police-texte);
+  color: var(--ardoise);
+  background: var(--brume);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── TITRES ─── */
+h1, h2, h3, h4, .t-h1, .t-h2, .t-h3, .t-h4 {
+  font-family: var(--police-titre);
+  font-weight: 800;
+  letter-spacing: 0.005em;
+  line-height: 1;
+  text-wrap: balance;
+}
+.t-h1 { font-size: var(--t-h1); line-height: 0.94; color: var(--couleur-titre); }
+.t-h2 { font-size: var(--t-h2); line-height: 1; color: var(--couleur-titre); margin: 0; }
+.t-h3 { font-size: var(--t-h3); line-height: 1.1; color: var(--couleur-titre); margin: 0; }
+.t-h4 { font-size: var(--t-h4); line-height: 1.15; font-weight: 700; color: var(--couleur-titre); margin: 0; }
+
+/* ─── TEXTE ─── */
+.chapeau { font-size: var(--t-chapeau); line-height: 1.6; color: var(--couleur-texte); max-width: 58ch; margin: 0; }
+.legende { display: block; margin-top: var(--e-3); font-size: var(--t-legende); line-height: 1.5; color: var(--couleur-legende); }
+.chiffre {
+  display: block; font-family: var(--police-signe); font-weight: 800;
+  font-size: var(--t-chiffre); line-height: 1; letter-spacing: -0.03em; color: var(--couleur-chiffre);
+}
+
+/* ─── REPÈRE DE SECTION (Orbitron, la signature) ─── */
+.section-label {
+  display: flex; align-items: center; gap: var(--e-3);
+  font-family: var(--police-signe);
+  font-size: var(--t-repere);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  color: var(--azure);
+}
+.section-label::before { content: ''; flex: none; width: 24px; height: 2px; border-radius: 2px; background: currentColor; }
+.section-label.light, .fond-fonce .section-label { color: var(--vert); }
+
+/* ─── EN-TÊTE DE SECTION : repère, titre, chapeau, alignés à gauche ─── */
+.entete { display: grid; gap: var(--e-5); max-width: 48rem; }
+.entete .section-label { margin: 0 0 calc(var(--e-1) * -1); }
+
+/* ─── PHOTO, ÉTIQUETTE, LÉGENDE ─── */
+.photo { position: relative; margin: 0; }
+.cadre { position: relative; overflow: hidden; border-radius: var(--r-petit); background: var(--navy); box-shadow: var(--ombre-levee); }
+.cadre img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.cadre::before { content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: var(--navy); mix-blend-mode: multiply; opacity: 0.12; }
+.cadre::after { content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(to top, rgba(13,30,46,0.38), rgba(13,30,46,0) 36%); }
+.etiquette, .puce {
+  position: absolute; z-index: 2; top: var(--e-3); left: var(--e-3);
+  padding: 5px 11px; border-radius: var(--r-pastille);
+  background: rgba(255,255,255,0.94); color: var(--marine);
+  font: 600 0.78125rem/1.3 var(--police-texte);
+  box-shadow: 0 2px 8px rgba(13,30,46,0.18);
+}
+
+/* ─── NOTE ─── */
+.note {
+  padding: var(--e-3) var(--e-4); border-radius: var(--r-petit);
+  background: rgba(52,154,218,0.07); border: 1px solid rgba(52,154,218,0.3);
+  font-size: 0.9375rem; line-height: 1.55; color: var(--couleur-texte);
+}
+.fond-fonce .note { background: rgba(255,255,255,0.05); border-color: rgba(255,255,255,0.18); }
+.note-titre { display: block; margin-bottom: var(--e-1); font-weight: 600; color: var(--couleur-titre); }
+
+/* ─── MENU ─── */
+#navbar {
+  transition: background 0.35s ease, box-shadow 0.35s ease;
+}
+#navbar.scrolled {
+  background: rgba(255,255,255,0.97) !important;
+  box-shadow: 0 1px 0 rgba(13,30,46,0.08), 0 4px 24px rgba(13,30,46,0.06);
+}
+.nav-logo { display: flex; align-items: center; color: #fff; text-decoration: none; transition: color 0.3s ease; }
+.nav-logo svg { display: block; height: 44px; width: auto; margin-left: -6px; }
+#navbar.scrolled .nav-logo { color: var(--marine); }
+.nav-logo:focus-visible { outline: 3px solid var(--vert); outline-offset: 4px; border-radius: 4px; }
+.nav-link {
+  font-family: var(--police-texte);
+  font-size: var(--t-bouton);
+  font-weight: 500;
+  color: rgba(255,255,255,0.85);
+  text-decoration: none;
+  padding: 6px 0;
+  position: relative;
+  transition: color 0.2s ease;
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0;
+  width: 100%; height: 1.5px;
+  background: var(--vert);
+  transform: scaleX(0); transform-origin: left;
+  transition: transform 0.28s var(--ressort);
+}
+.nav-link:hover { color: white; }
+.nav-link:hover::after { transform: scaleX(1); }
+.nav-link:focus-visible { outline: 3px solid var(--vert); outline-offset: 4px; border-radius: 2px; }
+#navbar.scrolled .nav-link { color: var(--ardoise); }
+#navbar.scrolled .nav-link:hover { color: var(--azure); }
+.nav-link.active, #navbar.scrolled .nav-link.active { color: var(--azure) !important; }
+.nav-link.active::after { transform: scaleX(1); background: var(--azure); }
+/* Menu transparent (haut de page, sur fond foncé ou bleu) : le lien actif reste blanc, souligné en vert */
+#navbar:not(.scrolled) .nav-link.active { color: #fff !important; }
+#navbar:not(.scrolled) .nav-link.active::after { background: var(--vert); }
+/* Sept liens : sous 1180 px, ils passent dans le menu à trois traits (voir checkWidth / menu.js, même seuil) */
+@media (max-width: 1179px) {
+  #navbar .nav-liens, #navbar .nav-bouton { display: none !important; }
+}
+
+/* ─── BOUTONS ─── */
+.btn-primary, .btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 12px 22px;
+  border-radius: var(--r-petit);
+  border: 1.5px solid transparent;
+  font-family: var(--police-texte);
+  font-size: var(--t-bouton);
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.25s var(--ressort);
+}
+.btn-primary {
+  background: var(--azure);
+  color: white;
+  box-shadow: 0 1px 2px rgba(13,30,46,0.12), 0 8px 20px -8px rgba(52,154,218,0.7);
+}
+.btn-primary:hover { background: var(--azur-fonce); transform: translateY(-1px); }
+.btn-outline { background: transparent; color: white; border-color: rgba(255,255,255,0.4); }
+.btn-outline:hover { border-color: white; background: rgba(255,255,255,0.06); transform: translateY(-1px); }
+.btn-primary:active, .btn-outline:active { transform: translateY(0); }
+.btn-primary:focus-visible, .btn-outline:focus-visible { outline: 3px solid var(--vert); outline-offset: 3px; }
+.btn-primary:disabled { cursor: default; transform: none; }
+
+/* ─── BOUTON PAUSE DES VIDÉOS DE FOND (accueil, problème) ─── */
+.video-pause {
+  display: grid; place-items: center;
+  width: 34px; height: 34px; border-radius: 50%;
+  color: white; cursor: pointer;
+  background: rgba(13,30,46,0.45);
+  border: 1px solid rgba(255,255,255,0.28);
+  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.25s ease, border-color 0.25s ease;
+}
+.video-pause:hover { background: var(--azure); border-color: var(--azure); transform: scale(1.08); }
+.video-pause:focus-visible { outline: 3px solid var(--vert); outline-offset: 3px; }
+.video-pause:active { transform: scale(0.92); }
+.video-pause .icone-lecture { display: none; }
+.video-pause[aria-pressed="true"] .icone-pause { display: none; }
+.video-pause[aria-pressed="true"] .icone-lecture { display: block; }
+
+/* ─── APPARITION AU DÉFILEMENT ─── */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.75s var(--ressort), transform 0.75s var(--ressort);
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+.reveal-d1 { transition-delay: 0.1s; }
+.reveal-d2 { transition-delay: 0.2s; }
+.reveal-d3 { transition-delay: 0.3s; }
+.reveal-d4 { transition-delay: 0.4s; }
+
+/* ─── POINT DES ATOUTS ─── */
+.feat-dot {
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--azure);
+  margin-top: 9px;
+}
+
+/* ─── BANDE DÉFILANTE DES PARTENAIRES ─── */
+.marquee-wrap {
+  overflow: hidden;
+  padding: var(--e-3) 0 var(--e-5);
+  mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+}
+.marquee-track {
+  display: flex;
+  gap: var(--e-5);
+  width: max-content;
+  will-change: transform;
+}
+.partner-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 200px;
+  height: 112px;
+  padding: var(--e-4) var(--e-5);
+  background: var(--blanc);
+  border-radius: var(--r-petit);
+  box-shadow: var(--ombre-posee);
+}
+.partner-item img { display: block; max-width: 100%; max-height: 72px; width: auto; height: auto; object-fit: contain; }
+.partner-sep { display: none; }
+
+/* ─── FORMULAIRE ─── */
+.form-input {
+  width: 100%;
+  background: white;
+  border: 1.5px solid rgba(13,30,46,0.14);
+  border-radius: var(--r-petit);
+  padding: 13px 16px;
+  font-family: var(--police-texte);
+  font-size: 1rem;
+  color: var(--marine);
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.form-input:hover { border-color: rgba(13,30,46,0.28); }
+.form-input:focus {
+  border-color: var(--azure);
+  box-shadow: 0 0 0 3px rgba(52,154,218,0.16);
+}
+.form-input::placeholder { color: var(--gris); }
+.form-label {
+  display: block;
+  font-family: var(--police-texte);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--marine);
+  margin-bottom: 8px;
+}
+
+@keyframes scrollPulse {
+  0%, 100% { opacity: 0.25; transform: scaleY(0.9); }
+  50% { opacity: 0.7; transform: scaleY(1.1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+/* ─── MENU : mise en page (sorti de index.html le 2026-11-24, commun à toutes les pages) ─── */
+.nav-rangee {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--e-5);
+  max-width: calc(var(--largeur) + 2 * var(--marge-x)); margin: 0 auto;
+  padding: var(--e-4) var(--marge-x);
+}
+.nav-liens { gap: var(--e-6); }
+.nav-bouton { min-height: 42px; padding: 9px 18px; }
+#mobile-menu { padding: var(--e-2) var(--marge-x) var(--e-4); border-top: 1px solid rgba(255,255,255,0.1); }
+#navbar.scrolled #mobile-menu { border-top-color: var(--couleur-filet); }
+.nav-mobile-liens { display: flex; flex-direction: column; gap: var(--e-4); padding-top: var(--e-3); }
+
+/* ─── PIED DE PAGE (charte : Inter partout, Orbitron réservé au logo) ─── */
+.pied { background: var(--marine); padding: var(--e-8) var(--marge-x) var(--e-6); }
+.pied-conteneur { max-width: var(--largeur); margin: 0 auto; }
+.pied-grille { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 64px; margin-bottom: 56px; }
+.pied-texte { max-width: 320px; margin: 0 0 12px; font-size: 0.9375rem; line-height: 1.7; color: var(--couleur-legende); }
+.pied-devise { margin: 0; font-size: 0.9375rem; font-style: italic; color: var(--vert); }
+.pied-titre { margin: 0 0 var(--e-4); font-size: 0.875rem; font-weight: 600; color: #fff; }
+.pied-liens { display: flex; flex-direction: column; gap: var(--e-3); }
+.pied-liens a, .pied-liens span { align-self: flex-start; font-size: 0.9375rem; color: var(--couleur-legende); text-decoration: none; transition: color 0.2s ease; }
+.pied-plan { display: grid; grid-template-columns: repeat(2, max-content); grid-auto-flow: column; grid-template-rows: repeat(5, auto); gap: var(--e-3) var(--e-7); }
+.pied-liens a:hover { color: #fff; }
+.pied-liens a:focus-visible { outline: 3px solid var(--vert); outline-offset: 3px; border-radius: 2px; }
+.pied-bas { padding-top: var(--e-5); border-top: 1px solid var(--couleur-filet); font-size: 0.8125rem; color: rgba(255,255,255,0.45); }
+@media (max-width: 768px) {
+  .pied-grille { grid-template-columns: 1fr; gap: 40px; }
+  .pied-plan { gap: var(--e-3) var(--e-6); }
+}
+
+/* Pied de page : colonne « Pages » (actualités, premier prototype) */
+.pied-grille { grid-template-columns: 2fr 1.3fr 1fr 1fr; }
+@media (max-width: 1023px) { .pied-grille { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 768px) { .pied-grille { grid-template-columns: 1fr; } }
+
+/* ════════════════════════════════════════════════════════════════
+   PAGES INTÉRIEURES (actualites.html, commanditaires.html) — 2026-11-24
+   En-tête de page sur fond marine, sous le menu transparent.
+   ════════════════════════════════════════════════════════════════ */
+.page-entete {
+  background: var(--marine);
+  padding: calc(var(--section-y) + 56px) var(--marge-x) var(--section-y);
+}
+.page-entete .entete { max-width: 52rem; }
+.page-conteneur { max-width: var(--largeur); margin: 0 auto; }
+.page-section { padding: var(--section-y) var(--marge-x); background: var(--brume); }
+.lien-fleche { color: var(--azure); font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.lien-fleche:hover { text-decoration-thickness: 2px; }
+.lien-fleche:focus-visible { outline: 3px solid var(--vert); outline-offset: 3px; border-radius: 2px; }
+
+/* ════════════════════════════════════════════════════════════════
+   ACTUALITÉS — pièces communes à l'aperçu (accueil) et à la page
+   Le contenu vient de assets/actualites.js ; l'affichage de assets/actualites-rendu.js.
+   ════════════════════════════════════════════════════════════════ */
+.act-meta {
+  display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-2) var(--e-3);
+  font: 700 var(--t-repere)/1.2 var(--police-signe); letter-spacing: 0.06em; color: var(--couleur-chiffre);
+}
+.act-etiquette {
+  font: 600 0.75rem/1 var(--police-texte); letter-spacing: 0; padding: 5px 10px; border-radius: var(--r-pastille);
+  background: rgba(52,154,218,0.12); color: var(--azure);
+}
+.fond-fonce .act-etiquette { background: rgba(126,198,54,0.14); color: var(--vert); }
+.act-visuel-texte {
+  display: flex; align-items: flex-end; height: 100%; padding: var(--e-5);
+  background: linear-gradient(160deg, var(--navy) 0%, var(--marine) 80%);
+  font: 800 clamp(1.6rem, 2.4vw, 2.2rem)/1 var(--police-titre); color: rgba(255,255,255,0.9);
+}
+
+/* Aperçu sur l'accueil : trois cartes */
+.act-cartes { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--e-7) var(--e-6); grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.act-carte a { display: block; text-decoration: none; color: inherit; border-radius: var(--r-petit); }
+.act-carte a:focus-visible { outline: 3px solid var(--vert); outline-offset: 6px; }
+.act-carte .cadre { aspect-ratio: 16 / 10; }
+.act-carte .cadre img { transition: transform 0.6s var(--ressort); }
+.act-carte a:hover .cadre img { transform: scale(1.03); }
+.act-carte .act-meta { margin-top: var(--e-4); }
+.act-carte .t-h4 { margin-top: var(--e-2); font-size: var(--t-h3); line-height: 1.1; }
+.act-carte a:hover .t-h4 { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.act-carte p.act-resume { margin: var(--e-2) 0 0; font-size: 0.9375rem; line-height: 1.6; color: var(--couleur-texte); }
+@media (max-width: 899px) { .act-cartes { grid-template-columns: 1fr; } }
+
+/* Page Actualités : une rangée par nouvelle, photo et texte côte à côte */
+.act-liste { list-style: none; margin: 0; padding: 0; }
+.act-article {
+  display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--e-5) var(--e-8); align-items: start;
+  padding: var(--e-8) 0; border-top: 1px solid var(--couleur-filet);
+  scroll-margin-top: 96px;
+}
+.act-article:first-child { padding-top: 0; border-top: 0; }
+.act-article .cadre { aspect-ratio: 4 / 3; }
+.act-article .t-h3 { margin-top: var(--e-3); }
+.act-article .act-texte p { margin: var(--e-4) 0 0; font-size: var(--t-texte); line-height: 1.7; color: var(--couleur-texte); max-width: 62ch; }
+.act-article .act-lien { display: inline-block; margin-top: var(--e-4); }
+.act-article:target .t-h3 { color: var(--azure); }
+@media (max-width: 767px) { .act-article { grid-template-columns: 1fr; padding: var(--e-7) 0; } }
+
+/* ════════════════════════════════════════════════════════════════
+   Remplace Tailwind (suite) : utilitaires encore utilisés dans les pages (voir le haut du fichier)
+   À garder en dernier : comme sous Tailwind, ils l'emportent sur la charte à force égale.
+   ════════════════════════════════════════════════════════════════ */
+/* Menu fixé en haut de la fenêtre (nav#navbar des trois pages) */
+.fixed { position: fixed; }
+.top-0 { top: 0px; }
+.right-0 { right: 0px; }
+.left-0 { left: 0px; }
+.z-50 { z-index: 50; }
+/* Liens et bouton du menu : cachés sur téléphone, affichés dès 768 px (le menu les recache sous 1180 px, plus haut) */
+.hidden { display: none; }
+@media (min-width: 768px) {
+  .md\:flex { display: flex; }
+  .md\:inline-flex { display: inline-flex; }
+}
+/* Texte lu par les lecteurs d'écran seulement (« Accompli : », « À venir : » dans Nos progrès) */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border-width: 0; }

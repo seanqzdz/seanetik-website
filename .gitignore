@@ -1,3 +1,8 @@
+# Refontes (archivées dans OneDrive, publiées via publier.mjs)
+refontes/
+publier.mjs
+seanetik_cpanel.zip
+
 # Outils de développement local
 node_modules/
 serve.mjs

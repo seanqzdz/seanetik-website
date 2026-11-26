@@ -3,6 +3,13 @@ deployment:
   tasks:
     - export DEPLOYPATH=/home/seanqzdz/public_html/
     - /bin/cp -R index.html $DEPLOYPATH
+    - /bin/cp actualites.html $DEPLOYPATH
+    - /bin/cp commanditaires.html $DEPLOYPATH
+    - /bin/cp contact.php $DEPLOYPATH
+    - /bin/cp mesure.php $DEPLOYPATH
+    - /bin/cp robots.txt $DEPLOYPATH
+    - /bin/cp sitemap.xml $DEPLOYPATH
+    - /bin/cp favicon.ico $DEPLOYPATH
     - /bin/cp -R assets $DEPLOYPATH
     - /bin/cp seanetik_icone_4096.png $DEPLOYPATH
     - /bin/cp seanetik_logo_horizontal_noir_8196.png $DEPLOYPATH
