@@ -40,19 +40,62 @@
 
 window.ACTUALITES = [
   {
-    // Source : PMC860/Mega-Genial/02 - Invitations (dates, heures, lieu). Demande de Jérémie, 2026-11-24.
-    id: 'expo-megageniale-2026',
-    date: '2026-11-24',
-    etiquette: 'Événement',
-    titre: 'Venez voir notre robot à l\'Expo MégaGÉNIALE',
-    resume: 'Les 27 et 28 novembre, notre robot vous attend à notre kiosque, à l\'Université de Sherbrooke. Entrée gratuite.',
+    // Sources : Createk - Parcours EST/journal.md (qualification le 29 nov., finale le 1er déc. au Théâtre Granada ;
+    // finale 2024 : Médiathèque/01 - Brut/2024-12-03_Sherbrooke_Createk-Finale) et parcoursest.ca/concours-createk
+    // (lu le 2026-12-03 : catégories Relève, Invention et Recherche ; critères). Jérémie a écrit « catégorie innovation » :
+    // le concours n'a pas de catégorie Innovation et notre inscription était en Invention. Aucun montant (règle du site).
+    // Photo : Médiathèque/01 - Brut/2026-12-01_Concours_Créatek/IMG_5810.JPEG (iPhone de l'équipe).
+    id: 'concours-createk-2026',
+    date: '2026-12-01',
+    etiquette: 'Distinction',
+    titre: 'Seanetik remporte la catégorie Invention du Concours Createk',
+    resume: 'À la finale du 1er décembre, à Sherbrooke, Seanetik remporte la catégorie Invention du Concours Createk Famille J.R. André Bombardier.',
     texte: [
-      'Les 27 et 28 novembre 2026, Seanetik tient un kiosque à l\'Expo MégaGÉNIALE, la plus grande exposition de génie universitaire au Canada.',
-      'Venez voir notre robot de près, sur sa remorque, et parler avec l\'équipe.',
-      'Vendredi 27 novembre, de 8 h 30 à 20 h 30, et samedi 28 novembre, de 8 h 30 à 15 h 30. Stade intérieur du Centre sportif de l\'Université de Sherbrooke, 2500, boulevard de l\'Université, à Sherbrooke. Entrée gratuite.',
+      'Le 1er décembre 2026, à la finale du Concours Createk Famille J.R. André Bombardier, au Théâtre Granada de Sherbrooke, Seanetik a remporté la catégorie Invention.',
+      'Organisé par Parcours EST, ce concours célèbre l\'innovation de la communauté entrepreneuriale de l\'Université de Sherbrooke. Les jurys évaluent l\'innovation technologique, la maturité du projet, son potentiel d\'affaires, son impact et la qualité de la présentation.',
+      'L\'équipe s\'est qualifiée le 29 novembre, avant de l\'emporter en finale. Seanetik avait déjà atteint la finale de ce concours en 2024.',
     ],
-    image: 'assets/images/solution/remorque.webp',
-    alt: 'La remorque Seanetik sur un quai, avec tout l\'équipement de nettoyage.',
+    image: 'assets/images/prix/prix_createk_2026.webp',
+    alt: 'Trois cofondateurs de Seanetik tiennent le trophée du Concours Createk, devant l\'affiche de Parcours EST.',
+    position: '50% 35%',
+    lien: { url: 'https://parcoursest.ca/concours-createk/', texte: 'En savoir plus sur le Concours Createk' },
+  },
+  {
+    // Source : PMC860/Mega-Genial/02 - Invitations (dates, lieu, « la plus grande exposition de génie universitaire au Canada »).
+    // Remplace l'invitation du 24 nov. 2026 (même id, même adresse). Photo : Médiathèque/01 - Brut/2026-11-28_MegaGENIAL/IMG_5795.JPEG
+    // (iPhone de l'équipe). Vue de drone du kiosque (DJI_20261128082746_0078_D.JPG) gardée en réserve.
+    id: 'expo-megageniale-2026',
+    date: '2026-11-28',
+    etiquette: 'Événement',
+    titre: 'Notre robot à l\'Expo MégaGÉNIALE',
+    resume: 'Les 27 et 28 novembre, le public a vu notre robot de près et parlé avec l\'équipe, à l\'Université de Sherbrooke.',
+    texte: [
+      'Les 27 et 28 novembre 2026, Seanetik tenait un kiosque à l\'Expo MégaGÉNIALE, la plus grande exposition de génie universitaire au Canada, au stade intérieur du Centre sportif de l\'Université de Sherbrooke.',
+      'Les visiteurs ont vu de près notre robot et l\'unité mobile qui le déploie, sur sa remorque, et ont pu poser leurs questions à l\'équipe.',
+    ],
+    image: 'assets/images/actualites/expo-megageniale-2026.webp',
+    alt: 'Huit membres de l\'équipe Seanetik, en t-shirt marine, posent devant le robot à leur kiosque de l\'Expo MégaGÉNIALE.',
+    lien: null,
+  },
+  {
+    // Sources : monteregieeconomique.com, appel « Prix Startup du futur 2026 » (lu le 2026-12-03 : 1re édition, jury jeunesse
+    // d'élèves du secondaire et du collégial, plus de 600 acteurs au gala) et publication LinkedIn de l'ADRIQ du 4 nov. 2026
+    // (nom « La startup du futur », Palais des congrès). Remplace l'annonce de finaliste (même id). Nombre de finalistes omis
+    // (10 ou 11 selon la source). Photo : 2026-11-26_Gala_de_l'ADRIQ/IMG_5793.JPG, signée Normand Huberdeau (filigrane).
+    // Récrit le 2026-12-03 pour faire sentir l'ampleur du gala (demande de Jérémie). Faits ajoutés : 36e gala (adriq.com),
+    // ADRIQ fondée en 1978 et réseau de plus de 8 600 acteurs (rapport de réalisations 2025 de l'ADRIQ).
+    id: 'adriq-startup-du-futur-2026',
+    date: '2026-11-26',
+    etiquette: 'Distinction',
+    titre: 'Seanetik remporte le Prix La startup du futur au Gala des Prix Innovation de l\'ADRIQ',
+    resume: 'Devant plus de 600 acteurs de l\'innovation réunis à Montréal, Seanetik reçoit la toute première édition du Prix La startup du futur de l\'ADRIQ.',
+    texte: [
+      'Le 26 novembre 2026, le milieu québécois de l\'innovation avait rendez-vous au Palais des congrès de Montréal pour le 36e Gala des Prix Innovation de l\'ADRIQ, devant une salle de plus de 600 personnes. Ce soir-là, l\'ADRIQ récompensait les entreprises et les organisations qui ont marqué l\'innovation au Québec. Seanetik est montée sur la même scène pour recevoir la toute première édition du Prix La startup du futur.',
+      'Fondée en 1978, l\'ADRIQ (Association pour le développement de la recherche et de l\'innovation du Québec) rassemble un réseau de plus de 8 600 acteurs de l\'innovation au Québec.',
+    ],
+    image: 'assets/images/prix/prix_adriq_startup_futur_2026.webp',
+    alt: 'Deux membres de l\'équipe Seanetik tiennent le trophée du Prix La startup du futur, entourés de huit personnes, sur le tapis rouge du Gala des Prix Innovation.',
+    credit: 'Normand Huberdeau, Groupe NH Photographies',
     lien: null,
   },
   {
@@ -71,21 +114,6 @@ window.ACTUALITES = [
     alt: 'Un membre de l\'équipe Seanetik, le prix Distinction en main, sur la scène du gala, entre deux autres personnes.',
     credit: 'Frederic Gosselin',
     position: '50% 25%',
-    lien: null,
-  },
-  {
-    // Source : publication LinkedIn de l'ADRIQ du 4 nov. 2026 (veille-mentions.md). Nombre de finalistes volontairement omis (11 ou 10 selon la source).
-    id: 'adriq-startup-du-futur-2026',
-    date: '2026-11-04',
-    etiquette: 'Distinction',
-    titre: 'Finaliste du Prix La startup du futur de l\'ADRIQ',
-    resume: 'Le 26 novembre, nous présentons Seanetik à un jury jeunesse, au Gala des Prix Innovation, à Montréal.',
-    texte: [
-      'Seanetik est finaliste de la première édition du Prix La startup du futur de l\'ADRIQ.',
-      'Le 26 novembre 2026, l\'équipe présente son projet à un jury jeunesse, au Gala des Prix Innovation, au Palais des congrès de Montréal.',
-    ],
-    image: '',
-    alt: '',
     lien: null,
   },
   {
